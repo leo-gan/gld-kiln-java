@@ -1,5 +1,7 @@
 # gld-kiln-java
 
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+
 gld-kiln-java encodes and decodes Kiln wire v2 in Java.
 Structs are positional, tensor payloads stay byte arrays, and a hostile count
 is rejected before the decoder allocates storage for it.
